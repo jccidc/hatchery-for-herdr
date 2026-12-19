@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hatchery Lantern Vale</title>
+<style>body{background:#080e16;color:#f3f7fa;max-width:1320px;margin:0 auto;font:16px system-ui;padding:2.5vh 3vw 3em}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}header{margin-bottom:2vh}h1{font-size:23px;margin:0 auto 0 0}video{display:block;background:#000;width:100%;aspect-ratio:16/9;max-height:71vh;border-radius:12px;margin-bottom:2vh}button,a{font:inherit;color:#93e9d5;text-decoration:none}button{color:inherit;background:#121f30;border:1px solid #213248;border-radius:9px;padding:.55rem .8rem;cursor:pointer;font-size:14px}small{color:#90a7be;margin-right:4px}button:hover,button[aria-current=true]{border-color:#85e2cd;background:#10393a}</style>
+<header><h1>Hatchery Lantern Vale</h1><a href="https://github.com/jccidc/hatchery-for-herdr">View on GitHub</a> &nbsp; <a href="https://github.com/jccidc/hatchery-for-herdr/releases/latest">Get Hatchery</a></header>
+<video id="v" controls playsinline poster="poster.jpg" aria-label="Hatchery Lantern Vale" preload="metadata" src="Hatchery%20Lantern%20Vale.mp4"></video><nav aria-label="Chapters"><button data-t="0"><small>0:00</small> Cobbit</button>
+<button data-t="6"><small>0:06</small> Workspace</button>
+<button data-t="10"><small>0:10</small> Thoughts & Files</button>
+<button data-t="14"><small>0:14</small> Spaces</button>
+<button data-t="18"><small>0:18</small> Rows</button>
+<button data-t="21"><small>0:21</small> Settings</button>
+<button data-t="24.5"><small>0:24</small> Colors</button>
+<button data-t="28"><small>0:28</small> System load</button>
+<button data-t="31"><small>0:31</small> Spotify</button>
+<button data-t="34"><small>0:34</small> Evolution</button>
+<button data-t="40"><small>0:40</small> Breeding</button>
+<button data-t="46.5"><small>0:46</small> Seasons</button>
+<button data-t="51"><small>0:51</small> Districts</button>
+<button data-t="53.8"><small>0:54</small> Village Post</button></nav>
+<script>const vid=document.getElementById('v'),buttons=Array.from(document.querySelectorAll('button'));for(const b of buttons)b.onclick=()=>{vid.currentTime=Number(b.dataset.t);vid.play()};vid.ontimeupdate=()=>{const active=buttons.filter(b=>Number(b.dataset.t)<=vid.currentTime).pop();buttons.forEach(b=>b.setAttribute('aria-current',String(b===active)))}</script></html>
