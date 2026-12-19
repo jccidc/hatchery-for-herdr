@@ -1,6 +1,6 @@
 ![Hatchery · A living workspace for Herdr](media/Hatchery.gif)
 
-[Watch Hatchery Lantern Vale · 60 seconds](media/Hatchery-Lantern-Vale.mp4) · [Installation and privacy](GUIDE.md) · [Layout recipe](RECIPE.md)
+[Watch Hatchery Lantern Vale · 60 seconds](https://jccidc.github.io/hatchery-for-herdr/) · [HD video](media/Hatchery-Lantern-Vale.mp4) · [Installation and privacy](GUIDE.md) · [Layout recipe](RECIPE.md)
 
 ## Try Hatchery
 
