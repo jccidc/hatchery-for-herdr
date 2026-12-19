@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="300" viewBox="0 0 240 100" preserveAspectRatio="none">
+<defs>
+  <linearGradient id="plume" x2=".32" y2="1"><stop stop-color="#b6fff1"/><stop offset=".34" stop-color="#467da0"/><stop offset=".8" stop-color="#253958"/><stop offset="1" stop-color="#131732"/></linearGradient>
+  <g id="wing" stroke="#17162d" stroke-width="3" stroke-linejoin="round">
+    <path fill="url(#plume)" d="M94 98Q45 95 31 71L43 73Q20 63 15 45L32 52Q8 34 3 5Q33 29 63 30Q94 32 103 84Z"/>
+    <path fill="#fff0a5" stroke="none" d="M8 12Q20 31 44 39L56 33Q30 28 8 12M21 51Q30 62 49 67L54 61ZM40 76L58 87L65 81Z"/>
+    <path fill="url(#plume)" d="M100 88Q80 83 62 68L73 69Q56 65 47 45Q92 48 100 88Z"/>
+  </g>
+</defs>
+<use xlink:href="#wing"/><use xlink:href="#wing" transform="translate(240) scale(-1 1)"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "layout:hatchery": {
+    "ctrl-shift-alt-m": "hatchery.music-open",
+    "ctrl-shift-alt-p": "hatchery.music-toggle",
+    "ctrl-shift-alt-left": "hatchery.music-previous",
+    "ctrl-shift-alt-right": "hatchery.music-next",
+    "ctrl-shift-alt-up": "hatchery.music-up",
+    "ctrl-shift-alt-down": "hatchery.music-down"
+  }
+}

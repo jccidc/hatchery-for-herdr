@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="220" viewBox="0 0 240 220">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#301c32" stop-opacity="0"/>
+      <stop offset=".75" stop-color="#67324e"/>
+      <stop offset="1" stop-color="#391e37"/>
+    </linearGradient>
+    <path id="fir" d="M0 0l-4 11h2l-6 10h4l-7 11h22L4 21h4L2 11h2z"/>
+    <g id="house">
+      <path d="M0 22V7h-2L11 -4L22 7H20V22Z"/>
+      <path d="M4 10h3v5H4zM13 10h3v5h-3z" fill="#e89f68"/>
+    </g>
+  </defs>
+  <rect width="240" height="220" fill="url(#sky)"/>
+  <g fill="#ffd08c"><circle cx="30" cy="92" r="1"/><circle cx="150" cy="77" r=".8"/><circle cx="125" cy="44" r="1"/><circle cx="200" cy="98" r=".7"/><circle cx="86" cy="64" r=".8"/></g>
+  <path fill="#46243e" d="M0 134L42 110L106 144L155 125L187 140L240 112V220H0Z"/>
+  <g fill="#281731">
+    <use xlink:href="#fir" x="12" y="104"/><use xlink:href="#fir" x="51" y="93"/><use xlink:href="#fir" x="172" y="126"/><use xlink:href="#fir" x="180" y="120"/>
+    <path d="M0 129Q60 114 141 148T240 156V220H0ZM65 132V98H60L75 71L90 98H85V134ZM75 71V62L86 65L75 68Z"/>
+    <path d="M70 103h3v7h-3zM77 103h3v7h-3z" fill="#ffbd81"/>
+    <use xlink:href="#house" x="24" y="107"/><use xlink:href="#house" x="91" y="118"/><use xlink:href="#house" x="127" y="129"/><use xlink:href="#house" x="193" y="143"/>
+  </g>
+  <g fill="#1d1327"><path d="M0 143Q40 122 127 165L240 202V220H0Z"/><use xlink:href="#fir" x="42" y="115"/><use xlink:href="#fir" x="149" y="150"/><use xlink:href="#fir" x="222" y="162"/><use xlink:href="#house" x="61" y="132"/><use xlink:href="#house" x="103" y="142"/></g>
+</svg>

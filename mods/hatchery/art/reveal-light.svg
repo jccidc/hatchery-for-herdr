@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+ <defs><radialGradient id="sun"><stop stop-color="#ffffff"/><stop offset=".12" stop-color="#fffadc"/><stop offset=".35" stop-color="#ffd478" stop-opacity=".65"/><stop offset="1" stop-color="#ffae61" stop-opacity="0"/></radialGradient></defs>
+ <circle cx="320" cy="320" r="319" fill="url(#sun)"/>
+ <path fill="#fffada" fill-opacity=".72" d="M317 306L320 8L324 306L477 98L336 308L616 246L346 318L636 320L340 325L531 488L332 335L320 636L311 335L153 586L301 330L40 400L298 323L3 320L297 316L85 167L306 309L238 73Z"/>
+ <circle cx="320" cy="320" r="203" fill="none" stroke="#fff9ef" stroke-width="1.5" opacity=".75"/>
+</svg>

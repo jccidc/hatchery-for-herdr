@@ -1,0 +1,389 @@
+{
+  "id": "root",
+  "type": "row",
+  "background": "chrome",
+  "titlebar": "none",
+  "theme": {
+    "light": "vale-morning",
+    "dark": "vale-dusk"
+  },
+  "terminal_padding": [
+    14,
+    12
+  ],
+  "preview": "mods/hatchery/art/vale-night.png",
+  "divider": {
+    "width": 1,
+    "color": "border",
+    "hover": "accent"
+  },
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "size": {
+        "px": 322
+      },
+      "min": 44,
+      "max": 500,
+      "children": [
+        {
+          "id": "sidebar-top",
+          "type": "block",
+          "size": {
+            "px": 46
+          },
+          "content": {
+            "mod": "sheet-side",
+            "props": {
+              "part": "top"
+            }
+          },
+          "window_drag": true
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "size": {
+                "px": 112
+              },
+              "min": 90,
+              "max": 500,
+              "content": {
+                "mod": "hatchery",
+                "props": {
+                  "part": "spaces"
+                }
+              }
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "min": 100,
+              "content": {
+                "mod": "hatchery",
+                "props": {
+                  "part": "agents"
+                }
+              }
+            }
+          ],
+          "divider": {
+            "width": 2,
+            "color": "border",
+            "hover": "accent"
+          }
+        },
+        {
+          "id": "hatchery-look",
+          "type": "block",
+          "size": {
+            "px": 40
+          },
+          "content": {
+            "mod": "hatchery",
+            "props": {
+              "part": "look"
+            }
+          }
+        },
+        {
+          "id": "ram",
+          "type": "block",
+          "size": {
+            "px": 91
+          },
+          "content": {
+            "mod": "hatchery",
+            "props": {
+              "part": "meter"
+            }
+          }
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "size": {
+            "px": 32
+          },
+          "content": {
+            "mod": "sheet-side",
+            "props": {
+              "part": "foot"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "resizable": false,
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "size": {
+            "px": 46
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "sheet-tabs"
+          }
+        },
+        {
+          "id": "workspace-dock",
+          "type": "row",
+          "divider": {
+            "width": 1,
+            "color": "border",
+            "hover": "accent"
+          },
+          "children": [
+            {
+              "id": "vale-stack",
+              "type": "column",
+              "divider": {
+                "width": 3,
+                "color": "border",
+                "hover": "accent"
+              },
+              "children": [
+                {
+                  "id": "vale",
+                  "type": "block",
+                  "content": {
+                    "mod": "hatchery",
+                    "props": {
+                      "part": "vale"
+                    }
+                  },
+                  "size": {
+                    "px": 260
+                  },
+                  "min": 180,
+                  "max": 540,
+                  "hidden": true
+                },
+                {
+                  "id": "work-body",
+                  "type": "row",
+                  "children": [
+                    {
+                      "id": "sheet",
+                      "type": "row",
+                      "children": [
+                        {
+                          "id": "main",
+                          "type": "block",
+                          "content": {
+                            "tab": "active",
+                            "pane": {
+                              "header": {
+                                "content": {
+                                  "mod": "sheet-pane"
+                                },
+                                "height": 32,
+                                "program_background": true
+                              },
+                              "focus": {
+                                "color": "accent",
+                                "width": 1
+                              },
+                              "gap": 1,
+                              "lone": true
+                            }
+                          }
+                        },
+                        {
+                          "id": "panel",
+                          "type": "column",
+                          "hidden": true,
+                          "size": {
+                            "px": 340
+                          },
+                          "min": 220,
+                          "children": [
+                            {
+                              "id": "panel-body",
+                              "type": "stack",
+                              "active": "files",
+                              "children": [
+                                {
+                                  "id": "files",
+                                  "type": "block",
+                                  "content": {
+                                    "mod": "files",
+                                    "props": {
+                                      "bare": true
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "changes",
+                                  "type": "block",
+                                  "content": {
+                                    "mod": "changes",
+                                    "props": {
+                                      "bare": true
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "thoughts",
+              "type": "block",
+              "content": {
+                "mod": "hatchery",
+                "props": {
+                  "part": "thoughts"
+                }
+              },
+              "size": {
+                "px": 356
+              },
+              "min": 304,
+              "max": 620,
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "id": "status-row",
+          "type": "row",
+          "size": {
+            "px": 28
+          },
+          "children": [
+            {
+              "id": "status",
+              "type": "block",
+              "content": {
+                "mod": "workspace-status"
+              }
+            },
+            {
+              "id": "spotify-status",
+              "type": "block",
+              "size": {
+                "px": 310
+              },
+              "content": {
+                "mod": "hatchery",
+                "props": {
+                  "part": "music"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "options": {
+    "pane_gaps": {
+      "kind": "choice",
+      "label": "Pane spacing",
+      "default": "off",
+      "choices": [
+        {
+          "value": "off",
+          "label": "Off"
+        },
+        {
+          "value": "4",
+          "label": "4 px"
+        },
+        {
+          "value": "8",
+          "label": "8 px"
+        },
+        {
+          "value": "12",
+          "label": "12 px"
+        }
+      ],
+      "set": {
+        "4": {
+          "sheet": {
+            "gap": 4
+          },
+          "main": {
+            "content": {
+              "pane": {
+                "gap": 4
+              }
+            }
+          }
+        },
+        "8": {
+          "sheet": {
+            "gap": 8
+          },
+          "main": {
+            "content": {
+              "pane": {
+                "gap": 8
+              }
+            }
+          }
+        },
+        "12": {
+          "sheet": {
+            "gap": 12
+          },
+          "main": {
+            "content": {
+              "pane": {
+                "gap": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    "sidebar_button": {
+      "kind": "choice",
+      "label": "Sidebar button",
+      "default": "rail",
+      "choices": [
+        {
+          "value": "rail",
+          "label": "Fold to rail"
+        },
+        {
+          "value": "hide",
+          "label": "Hide"
+        }
+      ]
+    },
+    "space_marks": {
+      "kind": "choice",
+      "label": "Space marks",
+      "default": "color",
+      "choices": [
+        {
+          "value": "color",
+          "label": "Color"
+        },
+        {
+          "value": "letter",
+          "label": "Letter"
+        }
+      ]
+    }
+  }
+}

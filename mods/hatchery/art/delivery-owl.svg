@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288" height="288" viewBox="0 0 48 48" shape-rendering="crispEdges">
+<defs><g id="wing">
+<path fill="#22182e" d="M13 20L2 11H0v14h3v5h6v3h7z"/><path fill="#a56955" d="M15 24L2 14v9h3v5h5v3h6z"/>
+<path fill="#ffd78a" d="M2 15l10 9H7l-5-5zm2 8h4l4 5H8z"/></g>
+<g id="eye"><circle cx="17" cy="18" r="8" fill="#fff0cb"/><circle cx="17" cy="18" r="5" fill="#512138"/>
+<path fill="#fff" d="M15 14h3v3h-3zm4 5h2v2h-2z"/></g></defs>
+<use xlink:href="#wing"/><use xlink:href="#wing" transform="translate(48) scale(-1 1)"/>
+<path fill="#28192f" d="M8 4h5l7 4h8l7-4h5v19l-5 7v9H13v-9l-5-7z"/>
+<path fill="#b06843" d="M10 6l10 5h8l10-5v16l-6 8H16l-6-8z"/>
+<path fill="#ffe4ae" d="M14 23h20v10H14z"/><use xlink:href="#eye"/><use xlink:href="#eye" transform="translate(14 0)"/>
+<path fill="#ffad24" d="M20 22h8l-4 5z"/>
+<path fill="#291c39" d="M9 29h30v17H9z"/><path fill="#ffdf90" d="M11 31h26v13H11z"/>
+<path fill="#bb6b39" d="M11 31l13 6 13-6v2l-13 7-13-7z"/><path fill="#fff2c5" d="M11 31h26l-13 6z"/>
+<circle cx="24" cy="38" r="4" fill="#ac2c46"/><circle cx="24" cy="37" r="2" fill="#ff5863"/>
+<path fill="#91f4ec" d="M42 0l2 5 4 2-4 1-2 5-1-5-4-1 4-2z"/>
+</svg>
