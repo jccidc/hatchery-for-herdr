@@ -31,7 +31,7 @@ def safe(root, name):
 
 def verify(src):
     manifest = json.loads(safe(src,"checksums.json").read_text(encoding="utf-8"))
-    require(safe(src,"VERSION.txt").read_text().strip()=="0.9.0","Unexpected installer version")
+    require(safe(src,"VERSION.txt").read_text().strip()=="0.10.0","Unexpected installer version")
     mod = FILES["mods/hatchery"]
     require(all(mod+"/"+name in manifest for name in ("main.js","mod.json","music.js","monitor.js","spaces.js")) and "VERSION.txt" in manifest,"Missing installer files")
     for name, digest in manifest.items():

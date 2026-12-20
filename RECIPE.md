@@ -6,8 +6,8 @@ Organize agent work across spaces, tabs and a collapsible timeline. Keep local r
 
 ## What you see
 
-- **Left** — Start at 322 px wide. Stack search and window controls (46 px), resizable Spaces (112 px), Agents filling the middle, appearance controls (40 px), CPU, RAM and commit meters (91 px) and the native footer (32 px). Choose Chips, List, Tree or Groups for Spaces. Detailed agent rows use two lines at 44 px. Offer Minimal, Compact and custom fields. Keep Colors, Layout, Rows and Town together above the meters.
-- **Center** — Put tabs in a 46 px strip. Dock Lantern Vale at about a quarter of the window height above the active terminal. Keep the native 340 px Files or Changes panel beside the terminal when opened. Across the bottom, give workspace status and optional Spotify controls a 28 px strip, reserving 310 px for music.
+- **Left** — Start at 322 px wide. Stack search and window controls (46 px), resizable Spaces (112 px), Agents filling the middle, appearance controls (40 px), CPU, RAM and commit meters (91 px) and the native footer (32 px). Choose Chips, List, Tree or Groups for Spaces. Detailed agent rows use two lines at 44 px. Offer Minimal, Compact and custom fields. Keep Colors, Layout, Rows, Town and Tabs together above the meters.
+- **Center** — Put tabs in a 36 px strip. Dock Lantern Vale at about a quarter of the window height above the active terminal. Keep the native 340 px Files or Changes panel beside the terminal when opened. Across the bottom, give workspace status and optional Spotify controls a 28 px strip, reserving 310 px for music.
 - **Right** — Open Thoughts from Workspace under Agents & spaces. Give it 356 px alongside both town and terminal. Put collapsible chat and project file shortcuts below the thought feed. Keep these separate from the native file browser.
 - **Palette** — Use Vale Dusk in dark mode with chrome #191823, panels #211f2d, text #f6f0e8, accent #7cdcea and cursor #ffda8b. Offer Vale Midnight as an alternative. Use Vale Morning in light mode with parchment #fffaf0 and teal #15675f. Use the host UI font for controls. Give Village Post 25 px Georgia headings, 14 px body text, wine #812b40, gold #ffd487 and paper #ffefca.
 
@@ -20,6 +20,12 @@ Show a short-lived draggable pet window above the terminal for focused status ch
 Visit Town for a draggable view. Dock reserves terminal space. Float returns to a small draggable view. Click a resident for its card or active chat. The purple house opens the Hatchery, the egg hall opens Collection and the teal house opens Journal. Click the light control to preview the opposite time of day. Esc or an outside press dismisses Collection.
 
 Highlight dividers on hover. Drag to resize. Route Dock, Float and Hide through one town setting so only one view runs. In Thoughts, group by time, space or resident. Needs you follows live blocked agents even with history off. Keep history opt-in and limit it to the last 24 hours or 1,000 entries, whichever is smaller. Let the center divider collapse and restore Files.
+
+### Project tabs
+
+Group by stable tab ID within each space. Give an expanded project a continuous tinted outline around its name and its sessions. Keep the header name-only, with counts and activity on hover. Start in Stacks with one group open at a time. Adaptive allows several open groups. Focus favors pinned, active and blocked sessions. Keep All searchable even when labels shrink. Support dragging tabs and entire groups, and offer same-folder suggestions without assigning them automatically.
+
+For an explicit cross-space move, accept only one terminal in a local tab with another tab remaining in the source. Verify terminal identity and source labels, park the pane, then relabel the live terminal with the destination space and unchanged tab ID. Restore the name and assign the project only after adoption. Recover to the source on failure. Keep native window buttons and Files and Changes accessible.
 
 ### Jobs and homes
 
@@ -48,7 +54,7 @@ Put a red mailbox below the eastern cottages. Also offer **Hatchery | Village Po
 Create `layouts/hatchery.json`, a row with no native title bar, 14 by 12 px terminal padding and a 1 px divider. Place the layout alongside `mods/hatchery/` and `themes/`. Use the following tree. Names in parentheses are `props.part` values unless specified.
 
 - `sidebar` column — shipped `sheet-side` (top), a column of Hatchery (spaces, agents) with a 2 px divider, Hatchery (look, meter), then `sheet-side` (foot).
-- `work` column — shipped `sheet-tabs`, a `workspace-dock` row, then a row of shipped `workspace-status` and Hatchery (music).
+- `work` column — Hatchery (tabs), a `workspace-dock` row, then a row of shipped `workspace-status` and Hatchery (music).
 - `workspace-dock` — a `vale-stack` column followed by Hatchery (thoughts). Start both thoughts and vale hidden until preferences load.
 - `vale-stack` — Hatchery (vale) with a 260 px fallback and a 3 px divider, then `work-body` containing `sheet`. Place the active tab in `sheet` with a 32 px `sheet-pane` header and 1 px focus ring. Beside it, hide a stack of shipped `files` and `changes` with `bare` true until requested.
 
@@ -61,6 +67,8 @@ Use Windows media controls, macOS Automation or Linux MPRIS for opt-in Spotify. 
 Clamp the dock to 180 to 540 px and Thoughts to 304 to 620 px. Render only the active street. Finish constructing every row before adding it to a parent. Herdr elements are single-use. Respect reduced motion, mute and quiet hours. Keep existing saves and explicit choices on upgrade. Exclude personal data, event logs and startup helpers. Use fictional projects in previews. Never type into real terminals to test a hatch. Windows has the native installer. Linux and macOS use the Python preview installer.
 
 ## Done when
+
+- Collapse a project, find a hidden member, drag the group and move a single local test terminal to a second space. Verify the tab ID, name, running process and file links survive.
 
 - Herdr checks the mod, the layout loads, each building opens the correct page and the terminal remains available below the dock.
 - New chat eggs roll Common families. A completed task gives one warmth, two for 15 active minutes, up to eight per local day. Eight warmth hatches a town egg. Give each founding family a draw weight of 10, 7, 4, 2 or 1 from Common through Legendary. Two town repeats guarantee a missing family on the next draw if one remains. A catch-up boost can fill the town nest on a later active day. It never fills the breeding nest.

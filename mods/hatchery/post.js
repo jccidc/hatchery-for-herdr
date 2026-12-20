@@ -164,6 +164,9 @@ function reportCard(view,r){
 }
 
 const archive=[
+  {tag:"v0.10.0",title:"Project tabs",notes:[
+    "Group related tabs in one frame. Choose Stacks, Adaptive or Focus in Tabs.",
+    "Right-click a single terminal tab to move it to a project in another local space."]},
   {tag:"v0.9.0-beta.13",title:"Lantern Vale at work",notes:[
     "Cinematic districts, homes and Frostlight ornaments arrived in the village.",
     "Workspace brought presets, live previews and Vale Dusk together. Thoughts gained a file shelf."]},

@@ -14,6 +14,19 @@ See which agent needs a decision, open the right file and jump back to the chat.
 
 ![Example workspace with fictional projects and music](preview.png)
 
+## Project tabs
+
+Right-click a tab and choose **New project**. Name it and choose a color and an icon. The name appears on the bar. The icon appears in the project menu. Hover over a project to see its sessions and activity.
+
+- **Group** by dropping a tab on the center of a project name. Click the name to collapse or expand the group. Right-click the name to edit it, start a session or ungroup without closing any tabs.
+- **Reorder** by dragging a project header or a tab to an edge. Drop a tab on another project's member to join. Drop it on a loose tab to remove it from the project.
+- **Find a session** under **All**. Search by title, project or folder. The list covers the current space, including hidden tabs.
+- **Move a running tab** with **Move to space…**. Pick a local space, then an existing project, **New project…** or **Move without a project**. Hatchery follows the moved session. The tab must contain one local terminal and at least one other tab must remain in its source space. Split tabs, remote sessions and mod panes stay put.
+
+Open **Tabs** beside **Town**. **Stacks** opens one project at a time. **Adaptive** lets several stay open. **Focus** prioritizes the active tab, pins and requests for attention. Each space remembers its own style and groups. Folder matches are suggestions. A tab project groups sessions independently of the folder links in Files.
+
+Groups use local space and tab IDs in Herdr shared settings. A cross-space move verifies the terminal with `hc get`, parks its pane, then uses `hc label` to reattach the running terminal with the original tab ID. This preserves chat file links. The new pane can have different scroll and zoom state. If attachment fails, Hatchery tries to return the terminal to the source. Use the recovery notification if the terminal remains parked. Tested on Windows with Herdr 0.1.21 and herdr-core 0.1.23.
+
 ## Work across projects
 
 - Choose **Chips**, **List**, **Tree** or **Groups** beside Spaces. Chips keeps projects compact. List shows branches. Tree opens a project's tabs without making you hunt through every tab bar. Click a chevron to expand, a tab to visit it, or right-click a space to rename it. Groups adds colored headers, project markers and status. Use the dots on a header to change its color.

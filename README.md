@@ -10,6 +10,14 @@ https://github.com/user-attachments/assets/52b2090f-eb51-49aa-b29e-76a202bcd6b1
 
 **Linux and macOS preview** · Open Herdr once, quit it and follow the [Python installation steps](GUIDE.md#macos-and-linux-preview). Automated checks run on Apple silicon and Ubuntu. Signed-in services and physical audio still need device testing.
 
+## Keep related tabs together
+
+Five chats for one project? Right-click a tab, choose **New project**, then drag related tabs onto the project name. Click the name to fold the whole group while the agents keep working.
+
+![Garden Studio and Design projects expanded, collapsed and on a narrow tab bar](media/project-tabs.png)
+
+Choose **Tabs** beside **Town** for Stacks, Adaptive or Focus. **All** searches every tab in the current space. To move a running single-terminal tab, right-click it and choose **Move to space…** → destination → project. [How project tabs work](GUIDE.md#project-tabs)
+
 ## Find the decision. Keep the context.
 
 Two players watered the same seed. Garden sync needs a decision. Read the question in Thoughts, open the replay in Files and jump back to the chat. Replace the replay at the same path and the link opens the new version.

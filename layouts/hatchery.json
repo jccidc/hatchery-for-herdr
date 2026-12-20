@@ -128,11 +128,14 @@
           "id": "tabs",
           "type": "block",
           "size": {
-            "px": 46
+            "px": 36
           },
           "window_drag": true,
           "content": {
-            "mod": "sheet-tabs"
+            "mod": "hatchery",
+            "props": {
+              "part": "tabs"
+            }
           }
         },
         {

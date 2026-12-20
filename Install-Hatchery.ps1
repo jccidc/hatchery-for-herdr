@@ -45,7 +45,7 @@ function Test-PackageContents {
     foreach($name in @("$moduleFolder/main.js","$moduleFolder/mod.json","VERSION.txt") + @($files.Values | Where-Object {$_ -like "*.json"})){
         if(!$hashes.ContainsKey($name)){throw "Incomplete package manifest"}
     }
-    if((Get-Content -LiteralPath "$PSScriptRoot/VERSION.txt" -Raw).Trim() -ne "0.9.0"){throw "Unexpected installer version"}
+    if((Get-Content -LiteralPath "$PSScriptRoot/VERSION.txt" -Raw).Trim() -ne "0.10.0"){throw "Unexpected installer version"}
     "Verified Hatchery $((Get-Content -LiteralPath "$PSScriptRoot/VERSION.txt" -Raw).Trim()) in $PSScriptRoot"
 }
 function Get-SafePath([string]$relative) {

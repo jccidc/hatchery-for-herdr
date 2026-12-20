@@ -1,3 +1,4 @@
+import {tabBar,initMenu,tabMenu} from "./tab-bar.js";
 import {openUpdates,delivery,syncUpdates,previewPost,postNotice,openPost} from "./updates.js";
 import {postOffice,initPost,syncReports} from "./post.js";
 import {openKeepsake,keepsake} from "./keepsakes.js";
@@ -34,6 +35,8 @@ import { dialogue, profile } from "./profile.js";
 export default class Hatchery extends View {
   init(_props,cx) {
     this.o = props() || {};
+    if(this.o.part==="tabs")return;
+    if(this.o.menu==="session-tabs")return initMenu(this,cx);
     this.width=320;
     this.night=this.o.night;
     this.page=this.o.page;
@@ -323,6 +326,8 @@ export default class Hatchery extends View {
   }
   render(cx) {
     const o=this.o;
+    if(o.part==="tabs")return tabBar(this,cx);
+    if(o.menu==="session-tabs")return tabMenu(this);
     if(o.part==="look")return lookBar();
     if(o.menu==="look")return lookPanel(this);
     if(o.part==="meter")return meters(this);

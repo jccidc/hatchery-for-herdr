@@ -1,3 +1,4 @@
+import {tabMode} from "./tab-bar.js";
 import {div,svg,image} from "gpui-kit";
 import {appHome,readTextFile,writeTextFile,layout,layouts,run,settings,shared,theme,themes} from "herdr";
 import {current,publish} from "./store.js";
@@ -57,7 +58,7 @@ export function lookBar() {
   const item=(id,name,value,icon,action,hint)=>button(id,row().gap(5).min_w(0).flex_1()
     .when(width<232,r=>r.child(icon))
     .when(width>=232,r=>r.child(col().min_w(0).flex_1().overflow_hidden()
-      .child(row().gap(4).when(width>=290,b=>b.child(icon)).child(label(name,12,t.foreground).font_medium()))
+      .child(row().gap(4).when(width>=360,b=>b.child(icon)).child(label(name,12,t.foreground).font_medium()))
       .when(width>=280,b=>b.child(label(value,11,t.muted))))),action)
     .flex_1().px(3).min_w(0).h(36).tooltip(hint+" · "+value);
   const divider=()=>div().w(1).h(16).bg(t.border).flex_none();
@@ -69,7 +70,9 @@ export function lookBar() {
     .child(divider()).child(item("rows","Rows",rowMode(current().prefs),col().gap(2).children([1,2,3].map(()=>div().w(13).h(2).bg(t.accent))),
       openRows,"Customize agent rows"))
     .child(divider()).child(item("town-style","Town",townStyle(current().prefs),image(asset("prop-house")).size(15),
-      ()=>openLook("Town"),"Town artwork"));
+      ()=>openLook("Town"),"Town artwork"))
+    .child(divider()).child(item("tabs","Tabs",tabMode(),label("▤",13,t.accent),
+      ()=>open("session-tabs",365,448),"Organize session tabs"));
 }
 export async function loadLook(view,cx) {
   try {view.mode=(await readLook()).mode;}

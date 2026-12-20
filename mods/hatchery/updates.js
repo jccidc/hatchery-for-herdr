@@ -2,7 +2,7 @@ import {div,image} from "gpui-kit";
 import {appHome,exec,openOverlay,readTextFile,settings,shared,setShared,writeTextFile} from "herdr";
 import {asset,row,col,label,button,close,guideSize} from "./ui.js";
 
-export const version="v0.9.0";
+export const version="v0.10.0";
 export const postSignal="hatchery.postSignal";
 export const historyKey="hatchery.patchNotes";
 export function openPost(page="Inbox"){
